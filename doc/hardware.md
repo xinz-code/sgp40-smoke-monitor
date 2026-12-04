@@ -8,6 +8,14 @@
 | SGP40 | VOC 气体传感器 | 0x59 |
 | SHT31 | 温湿度传感器，给 SGP40 做补偿 | 0x44（ADDR 拉高为 0x45） |
 
+## 引脚图
+
+![M5StampS3 引脚图](img/m5stamps3-pinmap.jpg)
+
+图片来自 [M5Stack 官方文档](https://docs.m5stack.com/en/core/StampS3)，版权归 M5Stack 所有，仅作接线参考。
+
+本项目用到的引脚：左侧排针的 **G13**（SDA，图中蓝底）和 **G15**（SCL，图中蓝底），以及 **3V3**、**GND**。
+
 ## 接线
 
 两个传感器并联在同一条 I2C 总线上，共 4 根线：
